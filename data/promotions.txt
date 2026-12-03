@@ -1,0 +1,4 @@
+# id|nomi|tavsif|muddat
+1|Birinchi soat bepul|Yangi ro'yxatdan o'tgan foydalanuvchilar uchun birinchi soat bepul|31.12.2026 gacha
+2|Moyka + parking|Parking joyini band qilganlarga avtomoykada 20% chegirma|31.01.2027 gacha
+3|Tungi tarif|22:00 dan 07:00 gacha parking narxi 50% arzon|doimiy

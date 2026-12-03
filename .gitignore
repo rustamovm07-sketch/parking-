@@ -1,0 +1,6 @@
+# Kompilyatsiya natijalari
+*.exe
+*.o
+*.obj
+parking
+build/

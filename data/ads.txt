@@ -1,0 +1,4 @@
+# id|sarlavha|matn|aloqa
+1|Avto ehtiyot qismlar do'koni|Original va sifatli ehtiyot qismlar, kafolat bilan|+998 90 000 00 01
+2|Avtosug'urta xizmati|OSAGO va KASKO polislarini 10 daqiqada rasmiylashtirish|+998 90 000 00 02
+3|Haydovchilik maktabi|B toifali kurslar, tajribali instruktorlar|+998 90 000 00 03

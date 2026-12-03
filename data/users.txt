@@ -1,0 +1,2 @@
+# id|ism_familiya|telefon|email|login|parol_xeshi|rol
+1|Tizim Administratori|+998900000000|admin@parking.local|admin|e7d140eeaf71fcfb|admin

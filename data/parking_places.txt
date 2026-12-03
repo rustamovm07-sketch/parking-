@@ -1,0 +1,9 @@
+# id|manzil|narx_som_soat|holat(bosh/band)|band_qilgan_login|band_vaqti
+1|Toshkent, Amir Temur ko'chasi 15, A-1|5000|bosh|-|0
+2|Toshkent, Amir Temur ko'chasi 15, A-2|5000|bosh|-|0
+3|Toshkent, Amir Temur ko'chasi 15, A-3|6000|bosh|-|0
+4|Toshkent, Mustaqillik shoh ko'chasi 7, B-1|7000|bosh|-|0
+5|Toshkent, Mustaqillik shoh ko'chasi 7, B-2|7000|bosh|-|0
+6|Toshkent, Bobur ko'chasi 22, C-1 (yopiq)|10000|bosh|-|0
+7|Toshkent, Bobur ko'chasi 22, C-2 (yopiq)|10000|bosh|-|0
+8|Toshkent, Chilonzor 9-kvartal, D-1|4000|bosh|-|0

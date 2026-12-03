@@ -1,0 +1,6 @@
+# id|nomi|tavsif|narx
+1|Avtomoyka|Kuzov va salonni to'liq yuvish, quritish va polirovka|60 000 so'm
+2|Restoran "Yo'l bo'yi"|Milliy va Yevropa taomlari, parking mijozlariga 10% chegirma|o'rtacha chek 80 000 so'm
+3|Lounge bar|Issiq va salqin ichimliklar, yengil gazaklar|30 000 so'mdan
+4|Avtotexnik xizmat|Kompyuter diagnostikasi, moy almashtirish, tormoz tizimi|100 000 so'mdan
+5|Shinomontaj|G'ildirak almashtirish, balansirovka, shinalarni damlash|40 000 so'mdan
